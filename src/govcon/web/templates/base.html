@@ -8,6 +8,7 @@
 <aside class="app-sidebar">
 <a class="brand" href="/operate"><span class="brandmark" aria-hidden="true">G</span><span>GovCon<span class="brand-caption">CONTRACT INTELLIGENCE</span></span></a>
 <nav class="app-tabs" aria-label="Main"><div class="nav-group"><p class="nav-label">Workspace</p><a href="/operate" {% if active_page == 'operate' and view == 'overview' %}class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span>Control center</span></a>
+<a href="/operate/flow" {% if active_page == 'workflow' %}class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v5H3z M16 14h5v5h-5z M8 7h10v7 M5 10v7h11"/></svg><span>How it works</span></a>
 <a href="/" {% if active_page == 'inbox' and opp is not defined %}class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M3 13h5l2 3h4l2-3h5"/></svg><span>Inbox</span></a>
 <a href="/pipeline" {% if active_page == 'pipeline' and opp is not defined %}class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h5v16H3z M10 4h5v16h-5z M17 4h4v16h-4z"/></svg><span>Pipeline</span></a>
 <a href="/search" {% if active_page == 'search' and opp is not defined %}class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-6-6 M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0"/></svg><span>Search</span></a>

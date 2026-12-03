@@ -241,6 +241,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.add_api_route("/vendors", vendors, methods=["GET"])
 
     # Ops
+    from govcon.web.workflow_page import workflow_page, workflow_snapshot
+
+    app.add_api_route("/operate/flow", workflow_page, methods=["GET"])
+    app.add_api_route("/operate/flow/data", workflow_snapshot, methods=["GET"])
     app.add_api_route("/ops", ops, methods=["GET"])
     app.add_api_route("/operate", operate, methods=["GET"])
     app.add_api_route("/operate/{view}", operate, methods=["GET"])
